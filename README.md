@@ -1,69 +1,87 @@
-# CodeIgniter 4 Application Starter
+# TechNews – News Application
 
-## What is CodeIgniter?
+## Student Details
 
-CodeIgniter is a PHP full-stack web framework that is light, fast, flexible and secure.
-More information can be found at the [official site](https://codeigniter.com).
+- **Name:** Niharika V Patil
+- **Registration Number:** 24UG00528
+- **Course:** B.Tech in Computer Science Engineering
+- **University:** Chanakya University
 
-This repository holds a composer-installable app starter.
-It has been built from the
-[development repository](https://github.com/codeigniter4/CodeIgniter4).
+## Project Overview
 
-More information about the plans for version 4 can be found in [CodeIgniter 4](https://forum.codeigniter.com/forumdisplay.php?fid=28) on the forums.
+TechNews is a web-based news application developed as part of the final project. It is designed to provide users with a platform to access and manage news articles through a simple and user-friendly interface.
 
-You can read the [user guide](https://codeigniter.com/user_guide/)
-corresponding to the latest version of the framework.
+The application is developed using the CodeIgniter 4 framework with PHP and MySQL.
 
-## Installation & updates
+## Technologies Used
 
-`composer create-project codeigniter4/appstarter` then `composer update` whenever
-there is a new release of the framework.
+- **Frontend:** HTML, CSS, Bootstrap, JavaScript
+- **Backend:** PHP
+- **Framework:** CodeIgniter 4
+- **Database:** MySQL
+- **Development Environment:** XAMPP
+- **Version Control:** Git and GitHub
 
-When updating, check the release notes to see if there are any changes you might need to apply
-to your `app` folder. The affected files can be copied or merged from
-`vendor/codeigniter4/framework/app`.
+## Main Features
 
-## Setup
+- User login and authentication
+- News article management
+- Displaying news articles
+- Database connectivity
+- Subscriber management
 
-Copy `env` to `.env` and tailor for your app, specifically the baseURL
-and any database settings.
+## Project Structure
 
-## Important Change with index.php
+- `app/` – Application controllers, models and views
+- `public/` – Public assets and application entry point
+- `tests/` – Application testing files
+- `writable/` – Cache, logs and other writable files
+- `composer.json` – Project dependencies
+- `spark` – CodeIgniter command-line tool
 
-`index.php` is no longer in the root of the project! It has been moved inside the *public* folder,
-for better security and separation of components.
+## Installation and Setup
 
-This means that you should configure your web server to "point" to your project's *public* folder, and
-not to the project root. A better practice would be to configure a virtual host to point there. A poor practice would be to point your web server to the project root and expect to enter *public/...*, as the rest of your logic and the
-framework are exposed.
+1. Clone the repository:
 
-**Please** read the user guide for a better explanation of how CI4 works!
+   ```bash
+   git clone https://github.com/niharikavpatil/TechNews-CodeIgniter.git
+   ```
 
-## Repository Management
+2. Open the project folder:
 
-We use GitHub issues, in our main repository, to track **BUGS** and to track approved **DEVELOPMENT** work packages.
-We use our [forum](http://forum.codeigniter.com) to provide SUPPORT and to discuss
-FEATURE REQUESTS.
+   ```bash
+   cd TechNews-CodeIgniter
+   ```
 
-This repository is a "distribution" one, built by our release preparation script.
-Problems with it can be raised on our forum, or as issues in the main repository.
+3. Install dependencies:
 
-## Server Requirements
+   ```bash
+   composer install
+   ```
 
-PHP version 8.2 or higher is required, with the following extensions installed:
+4. Copy the `env` file and rename the copy to `.env`.
 
-- [intl](http://php.net/manual/en/intl.requirements.php)
-- [mbstring](http://php.net/manual/en/mbstring.installation.php)
+5. Configure the database settings in `.env` according to your local MySQL setup.
 
-> [!WARNING]
-> - The end of life date for PHP 7.4 was November 28, 2022.
-> - The end of life date for PHP 8.0 was November 26, 2023.
-> - The end of life date for PHP 8.1 was December 31, 2025.
-> - If you are still using below PHP 8.2, you should upgrade immediately.
-> - The end of life date for PHP 8.2 will be December 31, 2026.
+6. Create the required database in MySQL and import the project database structure/data if provided separately.
 
-Additionally, make sure that the following extensions are enabled in your PHP:
+7. Start the CodeIgniter development server:
 
-- json (enabled by default - don't turn it off)
-- [mysqlnd](http://php.net/manual/en/mysqlnd.install.php) if you plan to use MySQL
-- [libcurl](http://php.net/manual/en/curl.requirements.php) if you plan to use the HTTP\CURLRequest library
+   ```bash
+   php spark serve
+   ```
+
+8. Open the application in your browser:
+
+   `http://localhost:8080`
+
+## Repository
+
+GitHub: https://github.com/niharikavpatil/TechNews-CodeIgniter
+
+---
+
+**Developed by Niharika V Patil**  
+**Registration Number: 24UG00528**  
+**B.Tech – Computer Science Engineering**  
+**Chanakya University**
