@@ -1,0 +1,254 @@
+/**
+ * TechNews - Custom Responsive Stylesheet (Bootstrap 5 Theme)
+ */
+
+:root {
+    --tn-navy: #102a43;
+    --tn-navy-dark: #0b1d30;
+    --tn-teal: #167d9a;
+    --tn-teal-dark: #0f5f75;
+    --tn-bg-light: #f4f6f8;
+    --tn-card-bg: #ffffff;
+    --tn-border: #d9e2ec;
+    --tn-text-main: #1f2933;
+    --tn-text-muted: #52606d;
+}
+
+body {
+    background-color: var(--tn-bg-light);
+    color: var(--tn-text-main);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1 0 auto;
+}
+
+/* Header & Navigation */
+.site-header {
+    background-color: var(--tn-navy);
+    color: #ffffff;
+    padding-top: 0.75rem;
+}
+
+.brand-logo {
+    color: #ffffff !important;
+    font-weight: 800;
+    letter-spacing: 2px;
+    font-size: 1.6rem;
+    text-decoration: none;
+}
+
+.top-nav a {
+    color: #d9e2ec;
+    text-decoration: none;
+    font-size: 0.94rem;
+    transition: color 0.15s ease-in-out;
+}
+
+.top-nav a:hover,
+.top-nav a.active {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.category-nav-bar {
+    background-color: rgba(0, 0, 0, 0.18);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 0.55rem 0;
+}
+
+.category-nav-bar a {
+    color: #cbd5e1;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.category-nav-bar a:hover,
+.category-nav-bar a.active {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* Buttons */
+.btn-technews {
+    background-color: var(--tn-teal);
+    color: #ffffff;
+    border: none;
+    padding: 0.5rem 1.2rem;
+    border-radius: 6px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+    transition: background-color 0.15s ease-in-out;
+}
+
+.btn-technews:hover {
+    background-color: var(--tn-teal-dark);
+    color: #ffffff;
+}
+
+.btn-technews-outline {
+    background-color: transparent;
+    border: 1px solid var(--tn-border);
+    color: var(--tn-text-muted);
+    padding: 0.45rem 1rem;
+    border-radius: 6px;
+    font-weight: 500;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-technews-outline:hover {
+    background-color: #e2e8f0;
+    color: var(--tn-text-main);
+}
+
+/* Cards & Headings */
+.tn-card {
+    background-color: var(--tn-card-bg);
+    border: 1px solid var(--tn-border);
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(16, 42, 67, 0.04);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tn-card-hover:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(16, 42, 67, 0.08);
+}
+
+.section-title {
+    color: var(--tn-navy);
+    font-weight: 700;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--tn-border);
+    margin-bottom: 1.5rem;
+}
+
+/* Responsive Article Images */
+.img-headline {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.img-grid {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-top-left-radius: 9px;
+    border-top-right-radius: 9px;
+}
+
+.img-detail-hero {
+    width: 100%;
+    max-height: 440px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.img-thumb-table {
+    width: 56px;
+    height: 42px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+/* Badges */
+.badge-category {
+    background-color: #e0f2fe;
+    color: #0369a1;
+    font-weight: 600;
+    font-size: 0.78rem;
+    padding: 0.35rem 0.65rem;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+.badge-published {
+    background-color: #def7ec;
+    color: #03543f;
+    font-weight: 600;
+}
+
+.badge-draft {
+    background-color: #fef3c7;
+    color: #92400e;
+    font-weight: 600;
+}
+
+/* Article Detail */
+.article-detail-card {
+    background-color: #ffffff;
+    border: 1px solid var(--tn-border);
+    border-radius: 10px;
+    padding: 2rem;
+}
+
+.article-content {
+    font-size: 1.08rem;
+    line-height: 1.8;
+    color: #1e293b;
+}
+
+/* Admin Bar & Stats */
+.admin-subbar {
+    background-color: #1a365d;
+    padding: 0.55rem 0;
+    color: #e2e8f0;
+    font-size: 0.88rem;
+}
+
+.admin-subbar a {
+    color: #93c5fd;
+    text-decoration: none;
+    margin-left: 1rem;
+}
+
+.admin-subbar a:hover {
+    text-decoration: underline;
+}
+
+.stat-box {
+    background: #ffffff;
+    padding: 1.2rem;
+    border-radius: 8px;
+    border: 1px solid var(--tn-border);
+    border-left: 5px solid var(--tn-teal);
+}
+
+/* Footer */
+.site-footer {
+    background-color: var(--tn-navy);
+    color: #cbd5e1;
+    padding: 2rem 0;
+    margin-top: 3rem;
+    text-align: center;
+}
+
+.site-footer a {
+    color: #cbd5e1;
+    text-decoration: none;
+}
+
+.site-footer a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+@media (max-width: 767.98px) {
+    .img-headline {
+        height: 230px;
+    }
+
+    .article-detail-card {
+        padding: 1.25rem;
+    }
+}

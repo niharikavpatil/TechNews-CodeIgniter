@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="phoneGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#phoneGrad)"/>
+  <rect x="330" y="75" width="140" height="250" rx="22" fill="#0f172a" stroke="#93c5fd" stroke-width="4"/>
+  <rect x="344" y="96" width="112" height="205" rx="10" fill="#1d4ed8"/>
+  <circle cx="400" cy="86" r="3" fill="#93c5fd"/>
+  <circle cx="400" cy="160" r="24" fill="rgba(255,255,255,0.2)"/>
+  <rect x="364" y="205" width="72" height="10" rx="5" fill="rgba(255,255,255,0.75)"/>
+  <rect x="374" y="225" width="52" height="8" rx="4" fill="rgba(255,255,255,0.45)"/>
+  <text x="400" y="385" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="22" fill="#ffffff" letter-spacing="2">
+    NEXT-GEN SMARTPHONES
+  </text>
+</svg>

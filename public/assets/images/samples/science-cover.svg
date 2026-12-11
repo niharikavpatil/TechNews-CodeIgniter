@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="sciGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#102a43"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#sciGrad)"/>
+  <ellipse cx="400" cy="195" rx="95" ry="34" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="3" transform="rotate(30 400 195)"/>
+  <ellipse cx="400" cy="195" rx="95" ry="34" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="3" transform="rotate(-30 400 195)"/>
+  <ellipse cx="400" cy="195" rx="95" ry="34" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="3" transform="rotate(90 400 195)"/>
+  <circle cx="400" cy="195" r="16" fill="#38bdf8"/>
+  <text x="400" y="375" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="22" fill="#ffffff" letter-spacing="2">
+    SCIENCE &amp; INNOVATION
+  </text>
+</svg>

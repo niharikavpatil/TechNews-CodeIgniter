@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="techCoverGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#167d9a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#techCoverGrad)"/>
+  <rect x="275" y="100" width="250" height="170" rx="14" fill="rgba(255,255,255,0.08)" stroke="#7dd3fc" stroke-width="3"/>
+  <path d="M 335 160 L 305 185 L 335 210 M 465 160 L 495 185 L 465 210 M 415 150 L 385 220"
+        fill="none" stroke="#38bdf8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="400" y="360" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="22" fill="#ffffff" letter-spacing="2">
+    TECHNOLOGY &amp; SECURITY
+  </text>
+</svg>
